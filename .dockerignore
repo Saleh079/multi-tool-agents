@@ -1,0 +1,22 @@
+# Virtual environment (we install fresh in container)
+venv/
+__pycache__/
+*.pyc
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files (we pass these separately)
+.env
+
+# Logs
+*.log
+
+# Docker files don't need to copy themselves
+Dockerfile
+docker-compose.yml
